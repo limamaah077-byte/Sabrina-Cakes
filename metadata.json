@@ -1,0 +1,6 @@
+{
+  "name": "Sabrina Cakes",
+  "description": "Confeitaria artesanal em Pinhalzinho - SP. Bolos personalizados, bolos de festa, bolo de cenoura, doces de vitrine, tortas e cheesecakes feitos à mão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
